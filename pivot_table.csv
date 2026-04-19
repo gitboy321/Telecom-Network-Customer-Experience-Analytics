@@ -1,0 +1,9 @@
+,City vs complaints,City vs resolution delay
+Row Labels,Count of issue_id,Average of resolution_time_hrs
+Bengaluru,512,36.22460938
+Chennai,564,36.84929078
+Delhi,564,37.82624113
+Hyderabad,499,37.03406814
+Kolkata,452,35.06415929
+Mumbai,409,34.71882641
+Grand Total,3000,36.39766667
