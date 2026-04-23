@@ -17,7 +17,7 @@ Tools & Technologies Used
 Excel / Power Query – Data cleaning and preprocessing
 SQL Server (SSMS) – Data querying and analysis
 Python (Pandas) – Data processing and transformation
-Power BI – Data visualization and dashboard creation
+Tableau – Data visualization and dashboard creation
 
 Key Features
 
@@ -41,7 +41,7 @@ Project Workflow
 Data Cleaning using Excel & Power Query
 Data Analysis using SQL
 Data Processing using Python
-Visualization using Power BI
+Visualization using Tableau
 
 Outcome
 
@@ -52,7 +52,7 @@ Files Included
 Cleaned dataset (Excel/CSV)
 SQL scripts
 Python scripts / Notebook
-Power BI dashboard (.pbix)
+Tableau dashboard
 Project report
 
 Conclusion
